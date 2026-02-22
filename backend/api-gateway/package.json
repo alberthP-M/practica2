@@ -1,0 +1,27 @@
+{
+  "name": "api-gateway",
+  "version": "1.0.0",
+  "main": "api-gateway.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@isaacs/brace-expansion": "^5.0.1",
+    "axios": "^1.13.4",
+    "cors": "^2.8.6",
+    "cross-spawn": "^7.0.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "glob": "^11.1.0",
+    "http-proxy-middleware": "^3.0.5",
+    "jest": "^30.2.0",
+    "minimatch": "^10.2.1",
+    "tar": "^7.5.8"
+  }
+}
